@@ -31,6 +31,7 @@ security analysis.
 | [Learning path](docs/learning-path.md) | Six self-paced milestones, short explanations, practice, and a glossary. |
 | [Resources](docs/resources.md) | A small catalog of free learning, access restrictions, and optional paid extras. |
 | [Tools and labs](docs/tools-and-labs.md) | Browser-first activities, authorized practice, and optional local tools. |
+| [Linux security distributions](docs/tools-and-labs.md#optional-linux-security-distributions) | Kali Linux, Parrot OS, and Security Onion: learning fit, requirements, and no-install alternatives. |
 | [Projects](docs/projects.md) | Five original exercises with fictional evidence and meaningful self-checks. |
 | [AI and cybersecurity](docs/ai-and-cybersecurity.md) | AI-assisted attacks and defense, risks to AI systems, and Microsoft Perception. |
 | [Careers](docs/careers.md) | Different security roles, useful foundations, and honest portfolio guidance. |

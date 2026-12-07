@@ -25,6 +25,8 @@ unsuitable account, or lacks needed accessibility features, use its linked
 account-free alternative. Ask a trusted adult about school/device rules and
 account eligibility; do not bypass restrictions.
 
+Resource IDs are stable link labels, not a study order or ranking.
+
 ## Foundations
 
 ### R1: This hub
@@ -307,6 +309,94 @@ expire annually. Eligible holders can use a
 [free renewal assessment](https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification)
 before expiry. Initial certification and re-earning an expired credential are
 different from renewal.
+
+## Linux security distributions
+
+**Optional exploration, not required installations.** Begin with the
+[comparison and paper activity](tools-and-labs.md#optional-linux-security-distributions).
+The public documentation below is readable without a signup. Separate forums,
+training, and support accounts have their own eligibility and privacy rules;
+those account requirements were not reviewed.
+
+Hardware figures are the checked providers' guidance for the specified edition
+or deployment, not performance guarantees. A VM needs those resources **in
+addition to** enough resources for its host and other running software.
+Check the current release, CPU architecture, virtualization support, and
+device-owner permission before any separate installation.
+
+### R15: Kali Linux
+
+**Provider:** Kali Linux project. **Cost:** `Free` distribution and documentation.
+**Start:** [official overview](https://www.kali.org/docs/introduction/what-is-kali-linux/)
+and [Should I Use Kali Linux?](https://www.kali.org/docs/introduction/should-i-use-kali-linux/).
+
+For later authorized penetration testing, auditing, and forensics practice.
+Kali's own guidance does **not** recommend it as a first Linux or general-purpose
+desktop. Build Linux, permissions, command-line, and networking foundations
+before using its tools in an assigned lab. The goal is understanding a test's
+scope and evidence, not collecting tools or scanning real systems.
+
+The [hardware guidance](https://www.kali.org/docs/installation/hard-disk-install/#system-requirements)
+suggests at least **2 GB RAM and 20 GB disk** for the default Xfce desktop/toolset;
+resource-intensive applications need more. Use the
+[official image and verification guide](https://www.kali.org/docs/introduction/download-official-kali-linux-images/)
+if a separate installation is authorized. These are references, not instructions
+to erase a disk or change a managed device.
+
+The free operating system is not a training course, exam voucher, or certification.
+Account-free alternative: [Project 4's offline lab report](projects.md#project-4-write-a-lab-report).
+
+### R16: Parrot OS
+
+**Provider:** Parrot Security project. **Cost:** `Free` Home and Security editions
+and public documentation.
+**Start:** [official documentation](https://parrotsec.org/docs/) and
+[edition/download comparison](https://parrotsec.org/download/).
+
+**Home Edition** is intended for everyday use and development without the
+bundled security-testing toolkit. **Security Edition** adds tools for authorized
+testing, forensics, and security research. They are different starting points,
+not two required installations. Learn Linux users, permissions, updates, and
+networking before attempting Security Edition labs.
+
+The checked Security Edition page lists a **quad-core processor, 4 GB RAM
+minimum (8 GB recommended), and 40 GB available storage**.
+Home has different requirements; match the image and requirements to the chosen
+edition and CPU architecture. A privacy/security feature is not permission to
+bypass school controls or a guarantee of anonymity.
+
+Use the official project's download and verification information, not an
+unofficial mirror or conversion script from a tutorial.
+Account-free alternative: [Project 3's permission design](projects.md#project-3-design-a-safer-club-app).
+No certification or commercial training purchase is needed for this comparison.
+
+### R17: Security Onion
+
+**Provider:** Security Onion Solutions. **Cost:** `Free` Community software and
+public documentation; Pro, commercial services, appliances, and hosting are
+`Paid - optional`.
+**Start:** [official Security Onion 3 documentation](https://docs.securityonion.net/en/3/main/).
+
+A defensive platform for network visibility, threat hunting, log analysis,
+and investigations, rather than a penetration-testing desktop.
+Study Linux, networking, and log interpretation first. A later authorized lab
+can connect alerts to evidence and case notes; this hub needs no deployment.
+
+The [version 3 hardware guide](https://docs.securityonion.net/en/3/main/hardware/)
+supports **x86-64, not ARM**, and distinguishes deployment roles.
+Its **Import** minimum is **2 CPU cores, 4 GB RAM, and 100 GB storage** for
+reviewing imported packet-capture or Windows-event-log files.
+Its **Standalone** minimum is **4 CPU cores, 24 GB RAM, 200 GB storage, and
+2 network interfaces**; real monitoring can require substantially more.
+Import is not equivalent to a full live-monitoring deployment.
+These requirements can exceed a school laptop's available resources.
+
+Use only educator-reviewed, non-sensitive sample files in a separately approved
+lab. Do not collect school traffic or import real student logs.
+[Pro](https://securityonionsolutions.com/pro/) adds enterprise features and
+support, not a prerequisite for learning the concepts. Check current offerings
+and pricing before any purchase; do not assume all advertised features are free.
+Account-free alternative: [Project 2's synthetic-log investigation](projects.md#project-2-triage-fictional-security-logs).
 
 ## Optional paid training
 

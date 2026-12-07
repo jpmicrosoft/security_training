@@ -105,6 +105,63 @@ Use the network-story table or
 [offline access-control lab](projects.md#project-4-write-a-lab-report)
 if you cannot use a local tool. Do not buy a tool to remove a school restriction.
 
+## Optional Linux security distributions
+
+A **Linux distribution**, or **distro**, packages the Linux operating system
+with selected software and settings. Some distributions bundle security-testing
+tools; others focus on defensive monitoring. A security-focused name does not
+make every task safe, make a computer invulnerable, or grant testing permission.
+
+**Learn Linux basics before a security toolbox:** files and directories, users
+and permissions, processes, networking, package updates, and careful command-line
+use. None of these distributions is required to complete the hub.
+You do not need to replace your current operating system or install all three.
+The [catalog](resources.md#linux-security-distributions) records official sources,
+free scope, hardware requirements, and optional paid extras.
+
+| Distribution | Main purpose | Beginner guidance | No-install practice |
+| --- | --- | --- | --- |
+| [Kali Linux](resources.md#r15-kali-linux) | Authorized penetration testing, security auditing, and forensics. | A later toolbox, not the recommended first Linux desktop. Learn Linux and networking first, then follow a specifically authorized lab. | [Project 4](projects.md#project-4-write-a-lab-report): explain scope, evidence, and a proposed recheck. |
+| [Parrot OS](resources.md#r16-parrot-os) | Home Edition for everyday Linux use; Security Edition adds a security-testing toolkit. | Home can be considered for separate, approved Linux practice without the bundled testing tools. Security Edition still requires technical foundations. | [Project 3](projects.md#project-3-design-a-safer-club-app): reason about users and permissions. |
+| [Security Onion](resources.md#r17-security-onion) | Defensive monitoring, alert investigation, threat hunting, and log analysis. | A later SOC platform, not a lightweight replacement for a normal desktop. Learn Linux, networking, and logs before planning a deployment. | [Project 2](projects.md#project-2-triage-fictional-security-logs): build a timeline and assess an alert. |
+
+### Choose without installing
+
+Write a short recommendation for each fictional learner:
+
+1. A beginner wants to understand Linux files and permissions.
+2. A learner with Linux/networking foundations has permission for a provider's
+   assigned testing lab and needs a compatible toolbox.
+3. A learner enjoys investigating alerts and wants to explore defensive work.
+
+**Evidence:** name the learning goal, a suitable option or reason to defer it,
+one prerequisite, one permission boundary, and an account-free activity.
+**Self-check:** foundations come first; Kali or Parrot Security may fit the
+authorized testing lab; Security Onion fits later defensive investigation.
+No scenario requires downloading an image, buying hardware, or renting a cloud VM.
+
+### Before a separate hands-on Linux lab
+
+A **virtual machine (VM)** runs a guest operating system inside a host computer.
+It still consumes the host's memory, processor, and disk resources.
+A VM can reach real networks depending on its configuration; it is **not
+automatically an isolated lab**.
+
+- Get explicit device-owner and school/guardian approval where applicable.
+  Prefer a mentor-configured lab VM or approved lab machine over replacing an
+  everyday operating system. Have the authorized owner verify network isolation
+  and the allowed targets before any testing.
+- Use official images and the project's checksum/signature-verification guidance.
+  Keep the system updated. Review backups and recovery before any installation;
+  installers and USB-imaging tools can erase existing data.
+- Do not change managed boot/security settings, bypass restrictions, or connect
+  a monitoring sensor to school/home traffic for these exercises. Use only
+  educator-reviewed, non-sensitive sample data in any separately approved lab.
+
+If hardware, permissions, or compatibility are unsuitable, use the paper
+activity instead. Free software does not include free hardware, hosting,
+professional support, or permission to monitor other people.
+
 ## Before an external lab
 
 Confirm the assigned target and allowed actions, age/account eligibility,
